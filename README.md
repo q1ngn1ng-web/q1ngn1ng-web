@@ -4,10 +4,8 @@
 
 一个喜欢把想法慢慢做成产品的开发者。
 
-- 🔭 正在做 **StudyHub** —— 结合本地大模型的学习平台
-- 🌱 正在学 **OpenSpec** 与 AI Agent 工作流
 - 🛠️ 常用 **Node.js / TypeScript / Python**
-- 🚩 兴趣：CTF、Web 开发、写点小工具
+- 🚩 兴趣：agent开发，网络安全，CTF、Web 开发、写点小工具
 
 <!--
 **q1ngn1ng-web/q1ngn1ng-web** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
