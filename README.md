@@ -1,5 +1,5 @@
 ## Hi there 👋
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=q1ngn1ng-web&show_icons=true&theme=radical)
+![GitHub Stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=q1ngn1ng-web&theme=dracula)
 <!--
 **q1ngn1ng-web/q1ngn1ng-web** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
