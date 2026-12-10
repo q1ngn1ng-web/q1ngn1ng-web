@@ -1,11 +1,5 @@
 <img align="right" width="340" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=q1ngn1ng-web&amp;theme=dracula" alt="GitHub Stats" />
 
-## 你好，我是 q1ngn1ng 👋
-
-一个喜欢把想法慢慢做成产品的开发者。
-
-- 🛠️ 常用 **Node.js / TypeScript / Python**
-- 🚩 兴趣：agent开发，网络安全，CTF、Web 开发、写点小工具
 
 <!--
 **q1ngn1ng-web/q1ngn1ng-web** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
